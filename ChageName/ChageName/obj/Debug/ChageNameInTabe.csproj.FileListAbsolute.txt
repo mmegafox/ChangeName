@@ -1,0 +1,80 @@
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe.config
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.pdb
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.pdb
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.AssemblyReference.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Form1.resources
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Properties.Resources.resources
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.GenerateResource.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.CoreCompileInputs.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNam.8461E140.Up2Date
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.exe
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.pdb
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 3 лаба\изменение данных\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.exe.config
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe.config
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.pdb
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.dll
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.pdb
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.xml
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.AssemblyReference.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.exe.config
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Form1.resources
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Properties.Resources.resources
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.GenerateResource.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.CoreCompileInputs.cache
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNam.8461E140.Up2Date
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.exe
+C:\Users\Sodium\Desktop\хумус\Проектирование и дизайн информационных систем\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.pdb
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe.config
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.exe
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\ChageNameInTabe.pdb
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.dll
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.pdb
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\Npgsql.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\bin\Debug\System.ValueTuple.xml
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Form1.resources
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.Properties.Resources.resources
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.GenerateResource.cache
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNam.8461E140.Up2Date
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.exe
+C:\Users\user\Desktop\8 4 лаба\ChageNameInTabe\ChageNameInTabe\obj\Debug\ChageNameInTabe.pdb
